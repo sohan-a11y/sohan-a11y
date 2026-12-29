@@ -39,14 +39,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sohan-a11y&theme=onedark&column=6&margin-w=15&margin-h=15" alt="sohan-a11y Trophies" />
-</div>
-
----
-
 ## 🌟 Featured Projects
 
 <table width="100%">
@@ -66,7 +58,7 @@
       <h3 align="center">🚀 GTM Engine</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/gtm-engine">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=gtm-engine&theme=tokyonight" alt="gtm-engine" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>Self-hosted AI Go-To-Market platform</b> replacing $100k+/yr SaaS tools with 5 autonomous AI agents (ICP scoring, deal intelligence, outbound personalization).</p>
@@ -75,7 +67,7 @@
       <h3 align="center">🖥️ AI Human</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/ai-human">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=ai-human&theme=tokyonight" alt="ai-human" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>Autonomous Windows desktop agent</b> operating PC like a human with multi-provider LLM vision, voice control, and self-improvement loops.</p>
@@ -86,7 +78,7 @@
       <h3 align="center">⚔️ Pentora</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/pentora">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=pentora&theme=tokyonight" alt="pentora" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>Autonomous web application pentest orchestrator</b> featuring 16 modules, Burp/ZAP REST integration, and LLM AI exploitation mode.</p>
@@ -95,7 +87,7 @@
       <h3 align="center">📱 OMNIX Agent</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/omnix-agent">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=omnix-agent&theme=tokyonight" alt="omnix-agent" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>On-device Android AI agent</b> powered by Google Gemma inference, accessibility-based UI controls, and voice action drivers.</p>
@@ -106,7 +98,7 @@
       <h3 align="center">🤖 CDP-to-MCP Gateway</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/cdp-mcp-gateway">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=cdp-mcp-gateway&theme=tokyonight" alt="cdp-mcp-gateway" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>Chrome DevTools Protocol to Model Context Protocol Gateway</b> exposing active desktop browser sessions to AI agents.</p>
@@ -115,7 +107,7 @@
       <h3 align="center">🥷 Stealth Network Client</h3>
       <p align="center">
         <a href="https://github.com/sohan-a11y/stealth-network-client">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=sohan-a11y&repo=stealth-network-client&theme=tokyonight" alt="stealth-network-client" />
+          <b>View the code</b>
         </a>
       </p>
       <p><b>High-performance Python HTTP client</b> with browser TLS handshake and JA3 fingerprint matching via <code>curl_cffi</code>.</p>
@@ -128,8 +120,6 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohan-a11y&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="175" alt="Overall Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohan-a11y&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
   <br/><br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=sohan-a11y&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
