@@ -51,6 +51,17 @@
 
 <table width="100%">
   <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🧠 Dynamic Parameters</h3>
+      <p align="center">
+        <a href="https://github.com/sohan-a11y/dynamic-parameters">
+          <img src="https://github.com/sohan-a11y/dynamic-parameters/raw/main/docs/media/header.png" width="100%" alt="Dynamic Parameters" />
+        </a>
+      </p>
+      <p><b>A 4B LLM that asks other open LLMs what it doesn't know</b> and turns the answer into new parameters, on 2 CPU cores. Asking 37 models instead of 6 found nothing new and doubled the wrong answers. Code, questions and every model's answers are public.</p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🚀 GTM Engine</h3>
       <p align="center">
